@@ -1,0 +1,5 @@
+Metric,No_Electrode,With_Electrode,PctChange
+Ultimate methane yield (mL/g VS),220,297,35
+Max production rate (mL/g VS/day),20,28,40
+Lag phase (days),3,2.1,-30
+Time to reach 90% yield (days),16.1531838195193,14.7836800533723,NaN

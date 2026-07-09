@@ -1,0 +1,7 @@
+Metric,No_Electrode,With_Electrode,Pct_Change
+Ultimate specific yield (mL CH4/g VS),220,297,35
+Max specific rate (mL CH4/g VS/day),20,28,40
+Lag phase (days),3,2.1,-30
+Time to 90% yield (days),16.1531838195193,14.7836800533723,-8.5
+Steady-state daily output (L CH4/day),211.220507956504,288.892564020286,36.8
+Single-batch total methane (L CH4),219.244396493877,296.366971253289,35.2
